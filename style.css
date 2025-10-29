@@ -1,0 +1,71 @@
+/* ========== Base (dark + green accent) ========== */
+body {
+  background-color: #121212;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px 20px 60px 20px;
+}
+
+/* navbar */
+.navbar {
+  background-color: #111;
+  border-bottom: 2px solid #006400;
+  padding: 10px 16px;
+}
+.navbar-brand { color:#fff; font-weight:700; font-size:1.15rem; }
+
+/* hamburger */
+#hamburgerButton {
+  display:flex; flex-direction:column; justify-content:space-between;
+  width:30px; height:22px; background:#006400; border:none; border-radius:6px; padding:4px; cursor:pointer;
+}
+#hamburgerButton .bar { height:3px; background:#fff; border-radius:2px; display:block; }
+
+/* dropdown */
+.hamburger-dropdown{ display:none; position:absolute; top:56px; left:10px; background:#1e1e1e; border:1px solid #444; border-radius:6px; min-width:160px; z-index:1200; padding:6px 0; box-shadow:0 6px 18px rgba(0,0,0,0.6); }
+.hamburger-dropdown .menu-item{ padding:10px 14px; color:#fff; cursor:pointer; }
+.hamburger-dropdown .menu-item:hover{ background:#006400; border-radius:4px; }
+
+/* tab content box */
+.tab-content{
+  background:#1e1e1e;
+  border-radius:8px;
+  padding:18px;
+  margin-top:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.5);
+}
+
+/* cards */
+.card { background:#282828; border:1px solid #444; color:#fff; border-radius:8px; }
+.card .card-title{ font-size:1.25rem; color:#fff; }
+.card .card-text{ color:#ddd; }
+
+/* buttons */
+.btn-custom { background:#006400; color:#fff; border:none; border-radius:6px; padding:8px 12px; cursor:pointer; }
+.btn-custom:hover { background:#004d00; }
+.btn-sm-custom { padding:2px 4px; border-radius:6px; background:#006400; border:none; color:#fff; cursor:pointer; }
+
+/* form labels */
+.form-label{ font-weight:600; color:#ddd; }
+
+/* flashcard (placeholder styles) */
+.flashcard-wrap{ perspective:1000px; width:100%; max-width:460px; margin:0 auto; }
+.flashcard { width:100%; height:220px; border-radius:8px; transform-style:preserve-3d; transition:transform .55s; position:relative; }
+.flashcard .side { position:absolute; inset:0; backface-visibility:hidden; border-radius:8px; padding:18px; display:flex; align-items:center; justify-content:center; font-size:1.1rem; }
+.flashcard .front { background:#222; color:#fff; }
+.flashcard .back { background:#0b3b0b; color:#fff; transform:rotateY(180deg); }
+.flashcard.flipped { transform:rotateY(180deg); }
+
+/* responsive */
+@media (max-width:768px){
+  .hamburger-dropdown { left:6px; right:6px; min-width:auto; }
+  .card .card-title{ font-size:1.1rem; }
+}
+
+/* utilities */
+.mt-2{ margin-top:.5rem; }
+.mb-2{ margin-bottom:.5rem; }
+.text-muted{ color:#bdbdbd; }
+.small{ font-size:.9rem; }
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+  <meta charset="utf-8" />  
+  <meta name="viewport" content="width=device-width,initial-scale=1" />  
+  <title>Pocket Classroom</title>    <!-- Bootstrap -->    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">    <!-- Your custom CSS -->    <link rel="stylesheet" href="style.css">  
+</head>  
+<body>    <!-- Navbar -->    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">  
+    <div class="container-fluid">  
+      <button class="navbar-toggler me-2" type="button" id="hamburgerButton" aria-label="Menu">  
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>  
+      </button>  
+<a class="navbar-brand position-absolute start-50 translate-middle-x" href="#">Pocket Classroom</a>  
+      <div id="hamburgerDropdown" class="hamburger-dropdown" role="menu" aria-hidden="true">  
+        <div class="menu-item" id="hamburgerLibrary" role="menuitem" tabindex="0">Library</div>  
+        <div class="menu-item" id="hamburgerAuthor" role="menuitem" tabindex="0">Author</div>  
+        <div class="menu-item" id="hamburgerLearn" role="menuitem" tabindex="0">Learn</div>  
+      </div>  
+    </div>  
+  </nav>    <!-- Main container -->    <main class="container mt-4">  
+    <!-- Library -->  
+    <section id="library" class="tab-content" style="display:none;"></section>  <!-- Author (form will be placed here) -->  
+<section id="author" class="tab-content" style="display:none;">  
+  <h2>Author Mode</h2>  
+  <form id="authorForm">  
+    <div class="mb-3">  
+      <label for="capsuleTitle" class="form-label">Title <span style="color:red">*</span></label>  
+      <input type="text" id="capsuleTitle" class="form-control" placeholder="Enter capsule title" required>  
+    </div>  
+
+    <div class="mb-3">  
+      <label for="capsuleSubject" class="form-label">Subject</label>  
+      <input type="text" id="capsuleSubject" class="form-control" placeholder="Enter subject">  
+    </div>  
+
+    <div class="mb-3">  
+      <label for="capsuleLevel" class="form-label">Level</label>  
+      <select id="capsuleLevel" class="form-select">  
+        <option>Beginner</option>  
+        <option>Intermediate</option>  
+        <option>Advanced</option>  
+      </select>  
+    </div>  
+
+    <div class="mb-3">  
+      <label for="capsuleDesc" class="form-label">Description</label>  
+      <textarea id="capsuleDesc" class="form-control" rows="4" placeholder="Enter description"></textarea>  
+    </div>  
+
+    <button type="submit" class="btn btn-custom">Save Capsule</button>  
+  </form>  
+  <div id="saveMessage" style="margin-top:10px;color:#00ff00;"></div>  
+</section>  
+
+<!-- Learn placeholder -->  
+<section id="learn" class="tab-content" style="display:none;"></section>
+
+  </main>    <!-- hidden file input for import -->    <input type="file" id="importFileInput" accept="application/json" style="display:none" />    <!-- Bootstrap JS -->    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>    <!-- App JS -->    <script src="script.js"></script>  </body>  
+</html>
